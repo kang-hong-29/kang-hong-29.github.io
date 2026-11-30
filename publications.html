@@ -1,940 +1,273 @@
-<!DOCTYPE html>
-
-<html>
-  <meta charset="utf-8">
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!--
-  The above 2 meta tags *must* come first in the <head>
-  to consistently ensure proper document rendering.
-  Any other head element should come *after* these tags.
- -->
-<title>Hong Kang</title>
-<!-- Set the base URL for all relative URLs within the document -->
-<base href="https://kang-hong-29.github.io">
-
-<!--
-  Allows control over where resources are loaded from.
-  Place as early in the <head> as possible, as the tag  
-  only applies to resources that are declared after it.
--->
-
-<!-- Short description of the document (limit to 150 characters) -->
-<!-- This content *may* be used as a part of search engine results. -->
-<meta name="description" content="Personal website of Hong Kang">
-
-<!-- Control the behavior of search engine crawling and indexing -->
-<meta name="robots" content="index,follow"><!-- All Search Engines -->
-<meta name="googlebot" content="index,follow"><!-- Google Specific -->
-
-<!-- Verify website ownership -->
-<meta name="google-site-verification" content=""><!-- Google Search Console -->
-<meta name="yandex-verification" content=""><!-- Yandex Webmasters -->
-<meta name="msvalidate.01" content=""><!-- Bing Webmaster Center -->
-<meta name="alexaVerifyID" content=""><!-- Alexa Console -->
-<meta name="p:domain_verify" content=""><!-- Pinterest Console-->
-<meta name="norton-safeweb-site-verification" content=""><!-- Norton Safe Web -->
-
-<!-- Allows control over how referrer information is passed -->
-<meta name="referrer" content="no-referrer">
-
-<!-- Disable automatic detection and formatting of possible phone numbers -->
-<meta name="format-detection" content="telephone=true">
-
-<!-- Completely opt out of DNS prefetching by setting to "off" -->
-<meta http-equiv="x-dns-prefetch-control" content="on">
-
-<!-- Geo tags -->
-<!-- meta name="ICBM" content="latitude, longitude"-->
-<!-- meta name="geo.position" content="latitude;longitude"-->
-<!-- meta name="geo.region" content="country[-state]"><Country code (ISO 3166-1): mandatory, state code (ISO 3166-2): optional; eg. content="US" / content="US-NY" -->
-<!-- meta name="geo.placename" content="city/town"><eg. content="New York City" -->
-
-<!-- Link to an external CSS file -->
-<link href="https://fonts.googleapis.com/css2?family=Parisienne&family=Courgette&family=Lobster&family=Pacifico&family=Yellowtail&family=Noto+Sans+JP:wght@400;900&family=Poppins:wght@500&family=Righteous&display=swap" rel="stylesheet">
-
-<link rel="stylesheet" href="/css/main.css">
-<!-- BootStrap CDN --> 
-<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
-<script src="https://kit.fontawesome.com/32a2b2a489.js" crossorigin="anonymous"></script>
-
-<script src="https://cdn.jsdelivr.net/npm/chart.js@2.8.0"></script> 
-
-<!--  GIT TALK CDN  for comment system -->
-<!--
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/gitalk@1/dist/gitalk.css">
-<script src="https://cdn.jsdelivr.net/npm/gitalk@1/dist/gitalk.min.js"></script> -->
-
-
-<!-- Provides information about an author or another person -->
-<link rel="me" href="mailto:hong(dot)kang(at)mail(dot)mcgill(dot)ca">
-<link rel="me" href="sms:+">
-
-<!-- Open Search -->
-<!-- link rel="search" href="/open-search.xml" type="application/opensearchdescription+xml" title="Search Title" -->
-
-<!-- Feeds -->
-<!-- link rel="alternate" href="https://feeds.feedburner.com/example" type="application/rss+xml" title="RSS" -->
-<!-- link rel="alternate" href="https://example.com/feed.atom" type="application/atom+xml" title="Atom 0.3" -->
-
-<!-- For IE 10 and below -->
-<!-- Place favicon.ico in the root directory - no tag necessary -->
-<link rel="apple-touch-icon" sizes="180x180" href="/assets/img/icons/apple-touch-icon.png">
-<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/icons/favicon-32x32.png">
-<link rel="icon" type="image/png" sizes="16x16" href="/assets/img/icons/favicon-16x16.png">
-<link rel="mask-icon" href="/assets/img/icons/safari-pinned-tab.svg" color="#5bbad5">
-
-<meta property="fb:app_id" content="">
-<meta property="og:url" content="/publications.html">
+<title>Publications · Hong Kang</title>
+<meta name="description" content="Publications by Hong Kang (McGill University &amp; Mila) on LLM agents, verifiable AI, mechanism design and decentralized systems.">
+<meta name="author" content="Hong Kang">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0C0E" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://kang-hong-29.github.io/publications.html">
 <meta property="og:type" content="website">
-<meta property="og:title" content="">
-<meta property="og:image" content="">
-<meta property="og:image:alt" content="">
-<meta property="og:description" content="">
-<meta property="og:site_name" content="Publications">
-<meta property="og:locale" content="en_US">
-<meta property="article:author" content="">
+<meta property="og:site_name" content="Hong Kang">
+<meta property="og:title" content="Publications · Hong Kang">
+<meta property="og:description" content="Publications by Hong Kang (McGill University &amp; Mila) on LLM agents, verifiable AI, mechanism design and decentralized systems.">
+<meta property="og:url" content="https://kang-hong-29.github.io/publications.html">
+<meta property="og:image" content="https://kang-hong-29.github.io/assets/img/avatar/me.jpg">
+<meta property="og:image:alt" content="Portrait of Hong Kang">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script>document.documentElement.className='js'</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
+<link rel="stylesheet" href="/assets/css/site.css?v=202611300435">
 
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:site" content="@">
-<meta name="twitter:creator" content="@">
-<meta name="twitter:url" content="/publications.html">
-<meta name="twitter:title" content="">
-<meta name="twitter:description" content="">
-<meta name="twitter:image" content="">
-<meta name="twitter:image:alt" content="">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="/"><i aria-hidden="true"><b></b><b></b><b></b><b></b></i>Hong Kang</a>
+    <nav aria-label="Primary"><a href="/#news">News</a><a href="/publications.html" aria-current="page">Papers</a></nav>
+  </header>
 
-<!-- Used for adding in-document CSS -->
-
-
-
-<!-- JavaScript & No-JavaScript tags -->
-
-<script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
-<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ho+j7jyWK8fNQe+A12Hb8AhRq26LrZ/JpcUGGOn+Y7RsweNrtN/tE3MoK7ZeZDyx" crossorigin="anonymous"></script>
-<!--
-<script>
-    $(document).ready(function() {
-        $(".toast").toast('show');
-    });
-</script> -->
-
-<script src="https://cdnjs.cloudflare.com/ajax/libs/clipboard.js/2.0.6/clipboard.min.js"></script>
-
-<noscript>
-  <!-- No JS alternative -->
-</noscript>
-  <body>
-    
-<nav class="navbar navbar-expand-lg glowing-border mb-4" style="font-family:Poppins;background-color:#10292e;">
-  <a class="navbar-brand" href="/index.html"><h4 style="font-family:Noto Sans JP;font-weight:600;color:#149f98;">Hong Kang</h4></a>
-  <button class="navbar-toggler text-black" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-    <i class="fas fa-caret-down"></i>
-  </button>
-  <div class="collapse navbar-collapse" id="navbarSupportedContent">
-    <ul class="navbar-nav mr-auto">
-        
-              <li class="nav-item">
-                  <a href="about.html" class="nav-link" style="font-family:Poppins;color:#149f98;">About</a>
-              </li>
-        
-              <li class="nav-item">
-                  <a href="publications.html" class="nav-link" style="font-family:Poppins;color:#149f98;">Publications</a>
-              </li>
-        
-              <li class="nav-item">
-                  <a href="blog.html" class="nav-link" style="font-family:Poppins;color:#149f98;">Blog</a>
-              </li>
-        
-              <li class="nav-item">
-                  <a href="/assets/pdf/CV_HongKang.pdf" class="nav-link" style="font-family:Poppins;color:#149f98;">Vitae</a>
-              </li>
-        
-    </ul>
-    <ul class="navbar-nav  justify-content-end">
-      <li class="nav-item">
-        
-<!-- Displays Social Media Icons based on _config.yml settings -->
-<span style="color:#CCCCCC;">
-    <i> &nbsp;&nbsp; </i>
-    
-        <a class="social-link" href="https://twitter.com/HongKkkang">
-        <span style="color: #CCCCCC;">
-            <i class="fab fa-twitter-square fa-lg"></i></a>
-        </span>
-    
-    
-        <a href="https://github.com/kang-hong-29">
-        <span style="color: #CCCCCC;">
-            <i class="fab fa-github-square fa-lg"></i></a>
-        </span>
-    
-    
-        <a href="https://www.linkedin.com/in/hong-kang-7666181a4">
-        <span style="color: #CCCCCC;">
-            <i class="fab fa-linkedin fa-lg"></i></a>
-        </span>
-    
-    
-    
-    
-     
-    
-    <a href="https://scholar.google.com/citations?user=KYRMGwcAAAAJ" >
-        <span style="color: #CCCCCC; margin-bottom: -5px;">
-            <img src="assets/img/icons/android-chrome-36x36.png" alt="Google Scholar" style="width:24px;height:24px;">
-        </span>
-    </a>
-    
-    <i> &nbsp;&nbsp; </i>
-</span>
-
-      </li>
-    </ul>
+  <main id="main">
+<section class="page-head">
+  <h1>Publications</h1>
+  <p>* Equal contribution. Citations on <a href="https://scholar.google.com/citations?user=KYRMGwcAAAAJ">Google Scholar</a>.</p>
+</section>
+<section class="sec" aria-labelledby="g1">
+  <h2 id="g1">Under review</h2>
+  <ol class="rows pubs">
+    <li>
+  <span class="v r">Under review</span>
+  <div>
+    <p class="pt">CacheWriter: Learning to Write Latent Messages for Frozen Language Models</p>
+    <p class="pa"><b>H. Kang</b> et al.</p>
   </div>
-</nav>
+</li>
 
-    <div class="container">
-      
-      <div class="card border-0">
-          <div class="card-body">
-            <p class="card-text">
-                
-<div class="blogcard  card-1 mb-4" style="width: 100%;">
-  <div class="card-body">
-    <h5 class="card-title text-center" style="font-size:36px;font-weight:700;">Publications</h5>
+    <li>
+  <span class="v r">AAAI 2027</span>
+  <div>
+    <p class="pt">VIC-HTN: Verifiable Intent Compilation with LLMs as Untrusted Parsers</p>
+    <p class="pa"><b>H. Kang</b> et al. · under review</p>
   </div>
+</li>
+
+  </ol>
+</section>
+<section class="sec" aria-labelledby="g2">
+  <h2 id="g2">2026</h2>
+  <ol class="rows pubs">
+    <li>
+  <span class="v">NeurIPS 2026</span>
+  <div>
+    <p class="pt"><a href="https://openreview.net/forum?id=jYSZwwreXP">TensorCommitments: A Lightweight Verifiable Inference for Large Language Models</a></p>
+    <p class="pa">O. Baser, E. Sadeghi, E. Wang, N. Vergauwen, S. Kazemian, <b>H. Kang</b>, S. Chinchali, S. Vishwanath · to appear</p>
+    <p class="ln"><a href="https://openreview.net/forum?id=jYSZwwreXP">OpenReview</a><a href="https://arxiv.org/abs/2602.12630">arXiv</a></p>
+  </div>
+</li>
+
+    <li>
+  <span class="v">ACL 2026</span>
+  <div>
+    <p class="pt"><a href="https://aclanthology.org/2026.acl-long.2205/">Preference Heads in Large Language Models: A Mechanistic Framework for Interpretable Personalization</a></p>
+    <p class="pa">W. Zhang, Y. Yuan, C. Han, Y. Tian, Z. Sun, L. Du, J. Kang, <b>H. Kang</b>, X. Liu, H. Wu</p>
+    <p class="ln"><a href="https://aclanthology.org/2026.acl-long.2205/">Paper</a><a href="https://aclanthology.org/2026.acl-long.2205.pdf">PDF</a><a href="https://arxiv.org/abs/2604.22345">arXiv</a><a href="https://github.com/weixuzhang/DPS">Code</a></p>
+  </div>
+</li>
+
+    <li>
+  <span class="v">IEEE ICBC 2026</span>
+  <div>
+    <p class="pt"><a href="https://ieeexplore.ieee.org/document/11575472">SoK of RWA Tokenization: A Systematization of Concepts, Architectures, and Legal Interoperability</a></p>
+    <p class="pa">J. Luo, X. Xiong, Z. Li, <b>H. Kang</b>, X. Liu, W. J. Knottenbelt, K. Tinn</p>
+    <p class="ln"><a href="https://ieeexplore.ieee.org/document/11575472">Paper</a><a href="https://arxiv.org/abs/2604.06608">arXiv</a></p>
+  </div>
+</li>
+
+    <li>
+  <span class="v">IEEE ICC 2026</span>
+  <div>
+    <p class="pt"><a href="https://ieeexplore.ieee.org/document/11587586">Privis: Towards Content-Aware Secure Volumetric Video Delivery</a></p>
+    <p class="pa">K. Hu, <b>H. Kang</b>, Y. Jin, J. Liu, C. Hu, H. Wu, X. Liu</p>
+    <p class="ln"><a href="https://ieeexplore.ieee.org/document/11587586">Paper</a><a href="https://arxiv.org/abs/2511.14005">arXiv</a></p>
+  </div>
+</li>
+
+    <li>
+  <span class="v">ACM TOIT 2026</span>
+  <div>
+    <p class="pt"><a href="https://dl.acm.org/doi/10.1145/3799704">A Blockchain-based Decentralized Low-carbon Electric Vehicle Charging System</a></p>
+    <p class="pa">R. Zhao, J. Sun, H. Yin, L. Lin, <b>H. Kang</b>, W. Cai</p>
+    <p class="ln"><a href="https://dl.acm.org/doi/10.1145/3799704">Paper</a><a href="https://faculty.washington.edu/weicaics/paper/papers/RongZSYLKC2026.pdf">PDF</a></p>
+  </div>
+</li>
+
+  </ol>
+</section>
+<section class="sec" aria-labelledby="g3">
+  <h2 id="g3">2025</h2>
+  <ol class="rows pubs">
+    <li>
+  <span class="v">IEEE ICBC 2025</span>
+  <div>
+    <p class="pt"><a href="https://ieeexplore.ieee.org/document/11114597">Toward Resilient Airdrop Mechanisms: Empirical Measurement of Hunter Profits and Airdrop Game Theory Modeling</a></p>
+    <p class="pa">J. Luo, <b>H. Kang</b>, S. Zheng, X. Liu</p>
+    <p class="ln"><a href="https://ieeexplore.ieee.org/document/11114597">Paper</a><a href="https://arxiv.org/abs/2503.14316">arXiv</a></p>
+  </div>
+</li>
+
+    <li>
+  <span class="v">ACM MM 2025</span>
+  <div>
+    <p class="pt"><a href="https://dl.acm.org/doi/10.1145/3746027.3755854">BS3: Bézier Slicing Middleware for 3D Mesh LOD Optimization</a></p>
+    <p class="pa">L. Lin, B. Fang, Z. Sun, K. Wang, <b>H. Kang</b>, W. Cai</p>
+    <p class="ln"><a href="https://dl.acm.org/doi/10.1145/3746027.3755854">Paper</a><a href="https://faculty.washington.edu/weicaics/paper/papers/LehaoLFSWKC25.pdf">PDF</a></p>
+  </div>
+</li>
+
+    <li>
+  <span class="v">IEEE ICME 2025</span>
+  <div>
+    <p class="pt"><a href="https://ieeexplore.ieee.org/document/11209908">ASimp: Automatic High-Poly 3D Mesh Simplification for Preprocessing Based on QoE</a></p>
+    <p class="pa">L. Lin, <b>H. Kang</b>, Y. Shi, H. Duan, A. El Saddik, W. Cai</p>
+    <p class="ln"><a href="https://ieeexplore.ieee.org/document/11209908">Paper</a><a href="https://faculty.washington.edu/weicaics/paper/papers/LehaoLKSDSC2025.pdf">PDF</a></p>
+  </div>
+</li>
+
+    <li>
+  <span class="v">IEEE TSMC 2025</span>
+  <div>
+    <p class="pt"><a href="https://ieeexplore.ieee.org/document/11029298">A Transaction Fee Mechanism for Resource Allocation in Blockchain-Based IoT Systems</a></p>
+    <p class="pa">R. Zhao, Y. Liu, <b>H. Kang</b>, W. Cai</p>
+    <p class="ln"><a href="https://ieeexplore.ieee.org/document/11029298">Paper</a><a href="https://faculty.washington.edu/weicaics/paper/papers/RongZLKC2025.pdf">PDF</a></p>
+  </div>
+</li>
+
+    <li>
+  <span class="v">IEEE TCSS 2025</span>
+  <div>
+    <p class="pt"><a href="https://ieeexplore.ieee.org/document/11037633">LocPoS: A Location-Based Proof-of-Stake Mechanism for Industrial Digital Twins</a></p>
+    <p class="pa">R. Zhao, <b>H. Kang</b>, Q. Zhang, S. Fan, W. Cai</p>
+    <p class="ln"><a href="https://ieeexplore.ieee.org/document/11037633">Paper</a><a href="https://faculty.washington.edu/weicaics/paper/papers/RongZKFC2025.pdf">PDF</a></p>
+  </div>
+</li>
+
+    <li>
+  <span class="v">IEEE TCSS 2025</span>
+  <div>
+    <p class="pt"><a href="https://ieeexplore.ieee.org/document/10839568">A Multidimensional Contract Design for Smart Contract-as-a-Service</a></p>
+    <p class="pa">J. Sun, H.-W. Long, <b>H. Kang</b>, Z. Fang, A. El Saddik, W. Cai</p>
+    <p class="ln"><a href="https://ieeexplore.ieee.org/document/10839568">Paper</a><a href="https://faculty.washington.edu/weicaics/paper/papers/JinghanSKFESC2025.pdf">PDF</a></p>
+  </div>
+</li>
+
+  </ol>
+</section>
+<section class="sec" aria-labelledby="g4">
+  <h2 id="g4">2024</h2>
+  <ol class="rows pubs">
+    <li>
+  <span class="v">IEEE TMC 2024</span>
+  <div>
+    <p class="pt"><a href="https://ieeexplore.ieee.org/document/10543079">Bridging Incentives and Dependencies: An Iterative Combinatorial Auction Approach to Dependency-Aware Offloading in Mobile Edge Computing</a></p>
+    <p class="pa"><b>H. Kang</b>, M. Li, L. Lin, S. Fan, W. Cai</p>
+    <p class="ln"><a href="https://ieeexplore.ieee.org/document/10543079">Paper</a><a href="https://faculty.washington.edu/weicaics/paper/papers/HongKLFC2024.pdf">PDF</a></p>
+  </div>
+</li>
+
+    <li>
+  <span class="v">ACM MM 2024</span>
+  <div>
+    <p class="pt"><a href="https://dl.acm.org/doi/10.1145/3664647.3681114">SemNFT: A Semantically Enhanced Decentralized Middleware for Digital Asset Immortality</a></p>
+    <p class="pa">L. Lin*, <b>H. Kang*</b>, X. Sun, W. Cai</p>
+    <p class="ln"><a href="https://dl.acm.org/doi/10.1145/3664647.3681114">Paper</a><a href="https://faculty.washington.edu/weicaics/paper/papers/LehaoLKSC2024.pdf">PDF</a></p>
+  </div>
+</li>
+
+  </ol>
+</section>
+<section class="sec" aria-labelledby="g5">
+  <h2 id="g5">2023</h2>
+  <ol class="rows pubs">
+    <li>
+  <span class="v">IEEE WCNC 2023</span>
+  <div>
+    <p class="pt"><a href="https://ieeexplore.ieee.org/document/10118890">Combinatorial Auction-enabled Dependency-Aware Offloading Strategy in Mobile Edge Computing</a></p>
+    <p class="pa"><b>H. Kang</b>, M. Li, S. Fan, W. Cai</p>
+    <p class="ln"><a href="https://ieeexplore.ieee.org/document/10118890">Paper</a><a href="https://faculty.washington.edu/weicaics/paper/papers/HongKLFC2023.pdf">PDF</a></p>
+  </div>
+</li>
+
+  </ol>
+</section>
+<section class="sec" aria-labelledby="g6">
+  <h2 id="g6">2021</h2>
+  <ol class="rows pubs">
+    <li>
+  <span class="v">Wiley-IEEE 2021</span>
+  <div>
+    <p class="pt"><a href="https://ieeexplore.ieee.org/document/9598351">Blockchain-enabled COVID-19 Contact Tracing Solutions</a></p>
+    <p class="pa"><b>H. Kang</b>, Z. Zhang, J. Dong, H. Xu, P. Valente Klaine, L. Zhang</p>
+    <p class="ln"><a href="https://ieeexplore.ieee.org/document/9598351">Paper</a></p>
+  </div>
+</li>
+
+    <li>
+  <span class="v">BRAINS 2021</span>
+  <div>
+    <p class="pt"><a href="https://ieeexplore.ieee.org/document/9569784">BeepTrace for COVID-19 Pandemic: A Demo</a></p>
+    <p class="pa"><b>H. Kang*</b>, Z. Zhang*, J. Dong, Y. Ji, H. Xu, L. Zhang</p>
+    <p class="ln"><a href="https://ieeexplore.ieee.org/document/9569784">Paper</a><a href="https://eprints.gla.ac.uk/243807/2/243807.pdf">PDF</a></p>
+  </div>
+</li>
+
+  </ol>
+</section>
+<section class="sec" aria-labelledby="g7">
+  <h2 id="g7">Preprints</h2>
+  <ol class="rows pubs">
+    <li>
+  <span class="v">OpenReview</span>
+  <div>
+    <p class="pt">Scaling LLM Agent Learning with Data Synthesis: A Comprehensive Survey</p>
+    <p class="pa">H. Zhang, Y. Chen, S. Fan et al. (31 authors, including <b>H. Kang</b>)</p>
+  </div>
+</li>
+
+    <li>
+  <span class="v">IACR ePrint 2025</span>
+  <div>
+    <p class="pt"><a href="https://eprint.iacr.org/2025/1715">UltraMixer: A Compliant Zero-Knowledge Privacy Layer for Tokenized Real-World Assets</a></p>
+    <p class="pa">Z. Li, <b>H. Kang</b>, X. Liu</p>
+    <p class="ln"><a href="https://eprint.iacr.org/2025/1715">Paper</a><a href="https://eprint.iacr.org/2025/1715.pdf">PDF</a></p>
+  </div>
+</li>
+
+    <li>
+  <span class="v">arXiv 2025</span>
+  <div>
+    <p class="pt"><a href="https://arxiv.org/abs/2511.14927">CPSL: Representing Volumetric Video via Content-Promoted Scene Layers</a></p>
+    <p class="pa">K. Hu, Y. Jin, J. Liu, X. Duan, <b>H. Kang</b>, X. Liu</p>
+    <p class="ln"><a href="https://arxiv.org/abs/2511.14927">arXiv</a></p>
+  </div>
+</li>
+
+  </ol>
+</section>
+
+  </main>
+  <footer class="foot" id="contact">
+    <a class="mail js-mail" data-fill href="#contact" data-u="hong.kang" data-h="ac.lligcm.liam">hong.kang [at] mail.mcgill.ca</a>
+    <p>© 2026 Hong Kang 康宏 · Montréal · Updated November 2026</p>
+  </footer>
 </div>
-<ol class="bibliography"><li><div class="row">
-  <div id="zhao2025transaction" class="col-sm-8">
-    
-      <div class="title font-weight-bold">A Transaction Fee Mechanism for Resource Allocation in Blockchain-Based IoT Systems</div>
-      <div class="author">
-        
-          
-            
-              
-                
-                  Zhao, Rong,
-                
-              
-            
-          
-        
-          
-            
-              
-                
-                  Liu, Yunshu,
-                
-              
-            
-          
-        
-          
-            
-              
-                <em>Kang, Hong</em>,
-              
-            
-          
-        
-          
-            
-              
-                
-                  and Cai, Wei
-                
-              
-            
-          
-        
-      </div>
-
-      <div class="periodical">
-      
-        <em>IEEE Transactions on Systems, Man, and Cybernetics: Systems</em>
-      
-      
-        2025
-      
-      </div>
-    
-
-    <div class="links">
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    </div>
-
-    <!-- Hidden abstract block -->
-    
-  </div>
-</div></li>
-<li><div class="row">
-  <div id="sun2025multidimensional" class="col-sm-8">
-    
-      <div class="title font-weight-bold">A Multidimensional Contract Design for Smart Contract-as-a-Service</div>
-      <div class="author">
-        
-          
-            
-              
-                
-                  Sun, Jinghan,
-                
-              
-            
-          
-        
-          
-            
-              
-                
-                  Long, Hou-Wan,
-                
-              
-            
-          
-        
-          
-            
-              
-                <em>Kang, Hong</em>,
-              
-            
-          
-        
-          
-            
-              
-                
-                  Fang, Zhixuan,
-                
-              
-            
-          
-        
-          
-            
-              
-                
-                  El Saddik, Abdulmotaleb,
-                
-              
-            
-          
-        
-          
-            
-              
-                
-                  and Cai, Wei
-                
-              
-            
-          
-        
-      </div>
-
-      <div class="periodical">
-      
-        <em>IEEE Transactions on Computational Social Systems</em>
-      
-      
-        2025
-      
-      </div>
-    
-
-    <div class="links">
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    </div>
-
-    <!-- Hidden abstract block -->
-    
-  </div>
-</div></li>
-<li><div class="row">
-  <div id="zhao2025locpos" class="col-sm-8">
-    
-      <div class="title font-weight-bold">LocPoS: A Location-Based Proof-of-Stake Mechanism for Industrial Digital Twins</div>
-      <div class="author">
-        
-          
-            
-              
-                
-                  Zhao, Rong,
-                
-              
-            
-          
-        
-          
-            
-              
-                <em>Kang, Hong</em>,
-              
-            
-          
-        
-          
-            
-              
-                
-                  Zhang, Qiyue,
-                
-              
-            
-          
-        
-          
-            
-              
-                
-                  Fan, Sizheng,
-                
-              
-            
-          
-        
-          
-            
-              
-                
-                  and Cai, Wei
-                
-              
-            
-          
-        
-      </div>
-
-      <div class="periodical">
-      
-        <em>IEEE Transactions on Computational Social Systems</em>
-      
-      
-        2025
-      
-      </div>
-    
-
-    <div class="links">
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    </div>
-
-    <!-- Hidden abstract block -->
-    
-  </div>
-</div></li>
-<li><div class="row">
-  <div id="kangtmc" class="col-sm-8">
-    
-      <div class="title font-weight-bold">Bridging Incentives and Dependencies: An Iterative Combinatorial Auction Approach to Dependency-Aware Offloading in Mobile Edge Computing</div>
-      <div class="author">
-        
-          
-            
-              
-                <em>Kang, Hong</em>,
-              
-            
-          
-        
-          
-            
-              
-                
-                  Li, Minghao,
-                
-              
-            
-          
-        
-          
-            
-              
-                
-                  Lin, Lehao,
-                
-              
-            
-          
-        
-          
-            
-              
-                
-                  Fan, Sizheng,
-                
-              
-            
-          
-        
-          
-            
-              
-                
-                  and Cai, Wei
-                
-              
-            
-          
-        
-      </div>
-
-      <div class="periodical">
-      
-        <em>IEEE Transactions on Mobile Computing</em>
-      
-      
-      </div>
-    
-
-    <div class="links">
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    </div>
-
-    <!-- Hidden abstract block -->
-    
-  </div>
-</div></li>
-<li><div class="row">
-  <div id="lin2024semnft" class="col-sm-8">
-    
-      <div class="title font-weight-bold">SemNFT: A Semantically Enhanced Decentralized Middleware for Digital Asset Immortality</div>
-      <div class="author">
-        
-          
-            
-              
-                
-                  Lin, Lehao*,
-                
-              
-            
-          
-        
-          
-            
-              
-                <em>Kang, Hong*</em>,
-              
-            
-          
-        
-          
-            
-              
-                
-                  Sun, Xinyao,
-                
-              
-            
-          
-        
-          
-            
-              
-                
-                  and Cai, Wei
-                
-              
-            
-          
-        
-      </div>
-
-      <div class="periodical">
-      
-        <em>In Proceedings of the 32nd ACM International Conference on Multimedia</em>
-      
-      
-        2024
-      
-      </div>
-    
-
-    <div class="links">
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    </div>
-
-    <!-- Hidden abstract block -->
-    
-  </div>
-</div></li>
-<li><div class="row">
-  <div id="kang2023combinatorial" class="col-sm-8">
-    
-      <div class="title font-weight-bold">Combinatorial Auction-enabled Dependency-Aware Offloading Strategy in Mobile Edge Computing</div>
-      <div class="author">
-        
-          
-            
-              
-                <em>Kang, Hong</em>,
-              
-            
-          
-        
-          
-            
-              
-                
-                  Li, Minghao,
-                
-              
-            
-          
-        
-          
-            
-              
-                
-                  Fan, Sizheng,
-                
-              
-            
-          
-        
-          
-            
-              
-                
-                  and Cai, Wei
-                
-              
-            
-          
-        
-      </div>
-
-      <div class="periodical">
-      
-        <em>In 2023 IEEE Wireless Communications and Networking Conference (WCNC)</em>
-      
-      
-        2023
-      
-      </div>
-    
-
-    <div class="links">
-    
-    
-    
-      <a href="https://ieeexplore.ieee.org/document/10118890" role="button" target="_blank"><i class="fas fa-external-link-alt"></i></a>
-    
-    
-    
-    
-    
-    
-    
-    
-    </div>
-
-    <!-- Hidden abstract block -->
-    
-  </div>
-</div></li>
-<li><div class="row">
-  <div id="kang2021blockchain" class="col-sm-8">
-    
-      <div class="title font-weight-bold">Blockchain-enabled COVID-19 Contact Tracing Solutions</div>
-      <div class="author">
-        
-          
-            
-              
-                <em>Kang, Hong</em>,
-              
-            
-          
-        
-          
-            
-              
-                
-                  Zhang, Zaixin,
-                
-              
-            
-          
-        
-          
-            
-              
-                
-                  Dong, Junyi,
-                
-              
-            
-          
-        
-          
-            
-              
-                
-                  Xu, Hao,
-                
-              
-            
-          
-        
-          
-            
-              
-                
-                  Valente Klaine, Paulo,
-                
-              
-            
-          
-        
-          
-            
-              
-                
-                  and Zhang, Lei
-                
-              
-            
-          
-        
-      </div>
-
-      <div class="periodical">
-      
-        <em>Wireless Blockchain: Principles, Technologies and Applications</em>
-      
-      
-        2021
-      
-      </div>
-    
-
-    <div class="links">
-    
-    
-    
-      <a href="https://ieeexplore.ieee.org/abstract/document/9598351" role="button" target="_blank"><i class="fas fa-external-link-alt"></i></a>
-    
-    
-    
-    
-    
-    
-    
-    
-    </div>
-
-    <!-- Hidden abstract block -->
-    
-  </div>
-</div></li>
-<li><div class="row">
-  <div id="kang2021beeptrace" class="col-sm-8">
-    
-      <div class="title font-weight-bold">Beeptrace for covid-19 pandemic: A demo</div>
-      <div class="author">
-        
-          
-            
-              
-                <em>Kang, Hong*</em>,
-              
-            
-          
-        
-          
-            
-              
-                
-                  Zhang, Zaixin*,
-                
-              
-            
-          
-        
-          
-            
-              
-                
-                  Dong, Junyi,
-                
-              
-            
-          
-        
-          
-            
-              
-                
-                  Ji, Yinghao,
-                
-              
-            
-          
-        
-          
-            
-              
-                
-                  Xu, Hao,
-                
-              
-            
-          
-        
-          
-            
-              
-                
-                  and Zhang, Lei
-                
-              
-            
-          
-        
-      </div>
-
-      <div class="periodical">
-      
-        <em>In 2021 3rd Conference on Blockchain Research & Applications for Innovative Networks and Services (BRAINS)</em>
-      
-      
-        2021
-      
-      </div>
-    
-
-    <div class="links">
-    
-    
-    
-      <a href="https://ieeexplore.ieee.org/abstract/document/9569784" role="button" target="_blank"><i class="fas fa-external-link-alt"></i></a>
-    
-    
-    
-    
-    
-    
-    
-    
-    </div>
-
-    <!-- Hidden abstract block -->
-    
-  </div>
-</div></li></ol>
-
-
-
-
-            </p>
-            
-              <p class="card-text"><small class="text-muted">This page was last updated at 2025-06-26 07:07.</small></p>
-            
-          </div>
-      </div>
-      
-    </div>
-    <div class="navbar navbar-default navbar-fixed-bottom">
-  <div class="container">
-    <p class="navbar-text pull-left">2025 - The Homepage of Hong Kang
-    </p>
-    <p class="navbar-text pull-right">
-            <!-- Displays Social Media Icons based on _config.yml settings -->
-
-<span style="color: Black;">
-     
-        <a class="social-link" href="https://twitter.com/HongKkkang">
-        <span style="color: black;">
-            <i class="fab fa-twitter-square fa-lg"></i></a>
-        </span>
-    
-    
-        <a href="https://github.com/kang-hong-29">
-        <span style="color: black;">
-            <i class="fab fa-github-square fa-lg"></i></a>
-        </span>
-    
-    
-        <a href="https://www.linkedin.com/in/hong-kang-7666181a4">
-        <span style="color: black;">
-            <i class="fab fa-linkedin fa-lg"></i></a>
-        </span>
-    
-    
-    
-    
-     
-    
-    <a href="https://scholar.google.com/citations?user=KYRMGwcAAAAJ" target="_blank">
-        <span style="color: #CCCCCC; margin-bottom: -5px;">
-            <img src="assets/img/icons/android-chrome-36x36.png" alt="Google Scholar" style="width:24px;height:24px;">
-        </span>
-    </a>
-    
-
-    <i> &nbsp;&nbsp; </i>
-</span>
-
-    </p>
-  </div>
-</div> 
-
-<script>
-  $(function () {
-    $('[data-toggle="popover"]').popover()
-  })
-</script>
-  </body>
+<script src="/assets/js/site.js?v=202611300435" defer></script>
+</body>
 </html>
