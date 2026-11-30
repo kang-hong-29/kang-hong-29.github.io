@@ -1,39 +1,41 @@
-# My Personal Website
+# kang-hong-29.github.io
 
-This repository hosts the source code for my personal website, built with the [Dumbarton theme](https://github.com/tcbutler320/Jekyll-Theme-Dumbarton). I've made some custom modifications to better suit my preferences and requirements. A huge thanks to the original developer of the Dumbarton theme for providing a solid foundation for this project.
+Source for [kang-hong-29.github.io](https://kang-hong-29.github.io), the personal site of Hong Kang (康宏), PhD student at McGill University and Mila.
 
-## Custom Modifications
+It is a small custom Jekyll site with no theme gem: one stylesheet, one script, and content kept in YAML. The home page has two small interactions: the name decodes from noise and swaps to 康宏 when tapped, and Fig. 1 shows agents passing cache messages; tapping an agent makes it send one.
 
-I have made several modifications to the original Dumbarton theme to tailor it to my needs. 
+## Updating content
 
-## GitHub Actions Workflow
+Almost every edit is a change to one of three files in `_data/`:
 
-I have set up a GitHub Actions workflow to build and deploy my website to GitHub Pages. This setup resolves the issues with using Jekyll-scholar, making it compatible with GitHub Pages.
+| File | What it holds |
+| --- | --- |
+| `_data/profile.yml` | Name, lead line, bio, links, email, CV path, education |
+| `_data/news.yml` | News, newest first |
+| `_data/publications.yml` | Publications grouped by year; `short` is the venue label, and `selected: true` also lists a paper on the home page |
 
-The workflow is triggered on every push to the `dev` branch, builds the Jekyll site, and deploys it to the `main` branch, from where GitHub Pages serves the website.
+The CV link is hidden for now: set `cv: /assets/pdf/CV_HongKang.pdf` in `_data/profile.yml` to show it, after replacing that PDF. After editing, bump `updated:` in `_config.yml`.
 
-You can find the workflow file in the `.github/workflows` directory of this repository, named `jekyll.yml`.
+Quote YAML values that contain a colon or `#`.
 
-## Building Locally
+## Layout
 
-If you wish to build the website locally.You should prepare the Ruby enviormentfirstly, then follow these steps:
+- `index.html`: home page (intro and Fig. 1, News, Selected papers, Education)
+- `publications.html`: the full list at `/publications.html`
+- `_layouts/default.html`: header and footer; `_includes/pub.html`: one publication row
+- `assets/css/site.css`: all styles; colour tokens are at the top, and dark mode follows the system setting
+- `assets/js/site.js`: email links, the name animation and Fig. 1
+- `redirects/`: old theme URLs (`/about.html`, `/contact.html`, …) redirect to the home page
 
-1. Clone this repository:
-   ```bash
-   git clone https://github.com/kang-hong-29/kang-hong-29.github.io.git
-2. Navigate to the repository directory:
-   ```bash 
-   cd kang-hong-29.github.io
-3. Install the necessary Ruby gems:
-   ```bash
-   bundle install
-4. Build the Jekyll site:
-   ```bash
-   bundle exec jekyll serve
-Now, you can access the website locally at http://127.0.0.1:4000.
+## Building locally
 
-## Acknowledgements
+```bash
+bundle install
+bundle exec jekyll serve
+```
 
-Thanks to the original developer of the Dumbarton theme for creating a great starting point for this website.
-Thanks to the Jekyll community for the support and resources that made this project possible.
-  
+Then open <http://127.0.0.1:4000>.
+
+## Deployment
+
+Pushing to `dev` runs `.github/workflows/jekyll.yml`, which builds the site and publishes `_site` to the `main` branch that GitHub Pages serves.

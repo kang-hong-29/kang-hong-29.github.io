@@ -1,14 +1,27 @@
-<!DOCTYPE html>
-{% assign theme = site.data.themes[site.ui_theme] %}
-<html>
-  {% include head.html %}
-  <body style="background-color:{{theme.background-color}};">
-    {% include nav.html %}
-    <div class="dumbarton-spacer-sm"></div>
-    <div class="container">
-      {{ content }}
-    </div>
-    <div class="dumbarton-spacer"></div>
-    {% include footer.html %}
-  </body>
+<!doctype html>
+<html lang="{{ site.lang | default: 'en' }}" class="no-js">
+<head>
+{% include head.html %}
+</head>
+<body>
+{%- assign p = site.data.profile -%}
+{%- if page.url == "/" -%}{%- assign home = "" -%}{%- else -%}{%- assign home = "/" | relative_url -%}{%- endif %}
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="{{ '/' | relative_url }}"><i aria-hidden="true"><b></b><b></b><b></b><b></b></i>{{ p.name }}</a>
+    <nav aria-label="Primary"><a href="{{ home }}#news">News</a><a href="{{ '/publications.html' | relative_url }}"{% if page.url == '/publications.html' %} aria-current="page"{% endif %}>Papers</a>{% if p.cv %}<a href="{{ p.cv | relative_url }}">CV</a>{% endif %}</nav>
+  </header>
+
+  <main id="main">
+{{ content }}
+  </main>
+
+  {%- assign rev_domain = p.email.domain | split: "" | reverse | join: "" %}
+  <footer class="foot" id="contact">
+    <a class="mail js-mail" data-fill href="#contact" data-u="{{ p.email.user }}" data-h="{{ rev_domain }}">{{ p.email.user }} [at] {{ p.email.domain }}</a>
+    <p>© {{ site.time | date: "%Y" }} {{ p.name }} {{ p.name_zh }} · Montréal · Updated {{ site.updated }}</p>
+  </footer>
+</div>
+<script src="{{ '/assets/js/site.js' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M' }}" defer></script>
+</body>
 </html>

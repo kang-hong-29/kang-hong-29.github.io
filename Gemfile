@@ -1,8 +1,4 @@
-# source "https://gems.ruby-china.com/"
 source 'https://rubygems.org'
-#gemspec
-gem 'jekyll'                    #Needed since this is a theme for Jekyll
-gem 'jekyll-feed'
-gem 'jekyll-scholar'
-gem 'jekyll-environment-variables'
-gem 'webrick', '~> 1.7'       # Required for Ruby 3.0+
+
+gem 'jekyll', '~> 4.3'
+gem 'webrick', '~> 1.7'   # needed by `jekyll serve` on Ruby 3+

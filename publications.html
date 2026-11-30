@@ -1,0 +1,20 @@
+---
+layout: default
+title: Publications
+permalink: /publications.html
+description: Publications by Hong Kang (McGill University & Mila) on LLM agents, verifiable AI, mechanism design and decentralized systems.
+---
+<section class="page-head">
+  <h1>Publications</h1>
+  <p>* Equal contribution. Citations on <a href="{{ site.data.profile.links[0].url }}">Google Scholar</a>.</p>
+</section>
+{%- for g in site.data.publications %}
+<section class="sec" aria-labelledby="g{{ forloop.index }}">
+  <h2 id="g{{ forloop.index }}">{{ g.group }}</h2>
+  <ol class="rows pubs">
+    {%- for pub in g.items %}
+    {% include pub.html pub=pub %}
+    {%- endfor %}
+  </ol>
+</section>
+{%- endfor %}

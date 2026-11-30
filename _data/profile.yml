@@ -1,0 +1,40 @@
+# Everything on the home page except News and Publications.
+name: Hong Kang
+name_zh: 康宏
+portrait: /assets/img/avatar/me.jpg
+cv:            # CV link hidden for now; set to /assets/pdf/CV_HongKang.pdf to show it again
+
+# The address is assembled in the browser to keep it away from simple scrapers.
+email:
+  user: hong.kang
+  domain: mail.mcgill.ca
+
+# Words wrapped in <b> are set in the accent colour.
+lead: Toward <b>trustworthy</b> and <b>collaborative</b> AI agents.
+bio: >-
+  PhD student in Computer Science at McGill University and Mila, advised by
+  <a href="https://www.cs.mcgill.ca/~xueliu/">Prof. Xue Liu</a>. I study how LLM agents exchange
+  information with each other, and how to check what they do before it becomes irreversible.
+  Before McGill, I designed incentive-compatible auctions for edge computing at CUHK-Shenzhen with
+  <a href="https://faculty.washington.edu/weicaics/">Prof. Wei Cai</a>.
+
+links:
+  - label: Scholar
+    url: https://scholar.google.com/citations?user=KYRMGwcAAAAJ
+  - label: GitHub
+    url: https://github.com/kang-hong-29
+  - label: LinkedIn
+    url: https://www.linkedin.com/in/hong-kang-7666181a4/
+  - label: ORCID
+    url: https://orcid.org/0009-0001-9713-8211
+
+education:
+  - when: 2025 – now
+    what: Ph.D., Computer Science
+    where: McGill University &amp; Mila
+  - when: 2021 – 2023
+    what: M.Phil., Computer &amp; Information Engineering
+    where: The Chinese University of Hong Kong, Shenzhen
+  - when: 2017 – 2021
+    what: B.Eng. (Hons, First Class), Electronics &amp; Electrical Engineering
+    where: University of Glasgow &amp; UESTC

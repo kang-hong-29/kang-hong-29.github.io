@@ -1,0 +1,29 @@
+{%- comment -%} One publication row. Param: pub. {%- endcomment -%}
+{%- assign pub = include.pub -%}
+{%- assign l = pub.links -%}
+{%- assign primary = l.paper | default: l.openreview | default: l.arxiv -%}
+<li>
+  <span class="v{% if pub.status == 'review' %} r{% endif %}">{{ pub.short }}</span>
+  <div>
+    <p class="pt">{% if primary %}<a href="{{ primary }}">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}</p>
+    <p class="pa">
+      {%- for a in pub.authors -%}
+        {%- assign bare = a | remove: "*" -%}
+        {%- if bare == "H. Kang" -%}<b>{{ a }}</b>{%- else -%}{{ a }}{%- endif -%}
+        {%- unless forloop.last -%}, {% endunless -%}
+      {%- endfor -%}
+      {%- if pub.et_al %} et al.{% endif -%}
+      {%- if pub.authors_note %} ({{ pub.authors_note | replace: "H. Kang", '<b>H. Kang</b>' }}){% endif -%}
+      {%- if pub.status == 'review' and pub.short != 'Under review' %} · under review{% elsif pub.status == 'accepted' %} · to appear{% endif -%}
+    </p>
+    {%- if l %}
+    <p class="ln">
+      {%- if l.paper %}<a href="{{ l.paper }}">Paper</a>{% endif -%}
+      {%- if l.openreview %}<a href="{{ l.openreview }}">OpenReview</a>{% endif -%}
+      {%- if l.pdf %}<a href="{{ l.pdf }}">PDF</a>{% endif -%}
+      {%- if l.arxiv %}<a href="{{ l.arxiv }}">arXiv</a>{% endif -%}
+      {%- if l.code %}<a href="{{ l.code }}">Code</a>{% endif -%}
+    </p>
+    {%- endif %}
+  </div>
+</li>

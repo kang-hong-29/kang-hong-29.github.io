@@ -1,0 +1,198 @@
+# Publications, newest first, grouped as on /publications.html.
+#
+#   short     venue label shown beside the title (e.g. "NeurIPS 2026")
+#   selected  true → also listed on the home page
+#   authors   "H. Kang" is underlined automatically; append * for equal contribution
+#   et_al     true → " et al." after the list
+#   status    published | accepted | review | preprint
+#   links     paper | pdf | arxiv | openreview | code  (only verified URLs)
+
+- group: Under review
+  items:
+    - title: "CacheWriter: Learning to Write Latent Messages for Frozen Language Models"
+      short: Under review
+      selected: true
+      authors: ["H. Kang"]
+      et_al: true
+      venue: Manuscript, 2026
+      status: review
+    - title: "VIC-HTN: Verifiable Intent Compilation with LLMs as Untrusted Parsers"
+      short: AAAI 2027
+      selected: true
+      authors: ["H. Kang"]
+      et_al: true
+      venue: AAAI Conference on Artificial Intelligence (AAAI), 2027
+      status: review
+
+- group: "2026"
+  items:
+    - title: "TensorCommitments: A Lightweight Verifiable Inference for Large Language Models"
+      short: NeurIPS 2026
+      selected: true
+      authors: ["O. Baser", "E. Sadeghi", "E. Wang", "N. Vergauwen", "S. Kazemian", "H. Kang", "S. Chinchali", "S. Vishwanath"]
+      venue: Advances in Neural Information Processing Systems (NeurIPS), 2026
+      status: accepted
+      links:
+        openreview: https://openreview.net/forum?id=jYSZwwreXP
+        arxiv: https://arxiv.org/abs/2602.12630
+    - title: "Preference Heads in Large Language Models: A Mechanistic Framework for Interpretable Personalization"
+      short: ACL 2026
+      selected: true
+      authors: ["W. Zhang", "Y. Yuan", "C. Han", "Y. Tian", "Z. Sun", "L. Du", "J. Kang", "H. Kang", "X. Liu", "H. Wu"]
+      venue: Annual Meeting of the Association for Computational Linguistics (ACL), 2026, pp. 47742–47754
+      status: published
+      links:
+        paper: https://aclanthology.org/2026.acl-long.2205/
+        pdf: https://aclanthology.org/2026.acl-long.2205.pdf
+        arxiv: https://arxiv.org/abs/2604.22345
+        code: https://github.com/weixuzhang/DPS
+    - title: "SoK of RWA Tokenization: A Systematization of Concepts, Architectures, and Legal Interoperability"
+      short: IEEE ICBC 2026
+      authors: ["J. Luo", "X. Xiong", "Z. Li", "H. Kang", "X. Liu", "W. J. Knottenbelt", "K. Tinn"]
+      venue: IEEE International Conference on Blockchain and Cryptocurrency (ICBC), 2026, pp. 1–20
+      status: published
+      links:
+        paper: https://ieeexplore.ieee.org/document/11575472
+        arxiv: https://arxiv.org/abs/2604.06608
+    - title: "Privis: Towards Content-Aware Secure Volumetric Video Delivery"
+      short: IEEE ICC 2026
+      authors: ["K. Hu", "H. Kang", "Y. Jin", "J. Liu", "C. Hu", "H. Wu", "X. Liu"]
+      venue: IEEE International Conference on Communications (ICC), 2026, pp. 1–6
+      status: published
+      links:
+        paper: https://ieeexplore.ieee.org/document/11587586
+        arxiv: https://arxiv.org/abs/2511.14005
+    - title: "A Blockchain-based Decentralized Low-carbon Electric Vehicle Charging System"
+      short: ACM TOIT 2026
+      authors: ["R. Zhao", "J. Sun", "H. Yin", "L. Lin", "H. Kang", "W. Cai"]
+      venue: ACM Transactions on Internet Technology, vol. 26, no. 2, pp. 1–31, 2026
+      status: published
+      links:
+        paper: https://dl.acm.org/doi/10.1145/3799704
+        pdf: https://faculty.washington.edu/weicaics/paper/papers/RongZSYLKC2026.pdf
+
+- group: "2025"
+  items:
+    - title: "Toward Resilient Airdrop Mechanisms: Empirical Measurement of Hunter Profits and Airdrop Game Theory Modeling"
+      short: IEEE ICBC 2025
+      authors: ["J. Luo", "H. Kang", "S. Zheng", "X. Liu"]
+      venue: IEEE International Conference on Blockchain and Cryptocurrency (ICBC), 2025, pp. 1–5
+      status: published
+      links:
+        paper: https://ieeexplore.ieee.org/document/11114597
+        arxiv: https://arxiv.org/abs/2503.14316
+    - title: "BS3: Bézier Slicing Middleware for 3D Mesh LOD Optimization"
+      short: ACM MM 2025
+      authors: ["L. Lin", "B. Fang", "Z. Sun", "K. Wang", "H. Kang", "W. Cai"]
+      venue: ACM International Conference on Multimedia (ACM MM), 2025, pp. 11928–11936
+      status: published
+      links:
+        paper: https://dl.acm.org/doi/10.1145/3746027.3755854
+        pdf: https://faculty.washington.edu/weicaics/paper/papers/LehaoLFSWKC25.pdf
+    - title: "ASimp: Automatic High-Poly 3D Mesh Simplification for Preprocessing Based on QoE"
+      short: IEEE ICME 2025
+      authors: ["L. Lin", "H. Kang", "Y. Shi", "H. Duan", "A. El Saddik", "W. Cai"]
+      venue: IEEE International Conference on Multimedia and Expo (ICME), 2025, pp. 1–6
+      status: published
+      links:
+        paper: https://ieeexplore.ieee.org/document/11209908
+        pdf: https://faculty.washington.edu/weicaics/paper/papers/LehaoLKSDSC2025.pdf
+    - title: "A Transaction Fee Mechanism for Resource Allocation in Blockchain-Based IoT Systems"
+      short: IEEE TSMC 2025
+      authors: ["R. Zhao", "Y. Liu", "H. Kang", "W. Cai"]
+      venue: "IEEE Transactions on Systems, Man, and Cybernetics: Systems, vol. 55, no. 9, pp. 5827–5838, 2025"
+      status: published
+      links:
+        paper: https://ieeexplore.ieee.org/document/11029298
+        pdf: https://faculty.washington.edu/weicaics/paper/papers/RongZLKC2025.pdf
+    - title: "LocPoS: A Location-Based Proof-of-Stake Mechanism for Industrial Digital Twins"
+      short: IEEE TCSS 2025
+      authors: ["R. Zhao", "H. Kang", "Q. Zhang", "S. Fan", "W. Cai"]
+      venue: IEEE Transactions on Computational Social Systems, vol. 12, no. 6, pp. 4770–4783, 2025
+      status: published
+      links:
+        paper: https://ieeexplore.ieee.org/document/11037633
+        pdf: https://faculty.washington.edu/weicaics/paper/papers/RongZKFC2025.pdf
+    - title: "A Multidimensional Contract Design for Smart Contract-as-a-Service"
+      short: IEEE TCSS 2025
+      authors: ["J. Sun", "H.-W. Long", "H. Kang", "Z. Fang", "A. El Saddik", "W. Cai"]
+      venue: IEEE Transactions on Computational Social Systems, vol. 12, no. 5, pp. 2267–2283, 2025
+      status: published
+      links:
+        paper: https://ieeexplore.ieee.org/document/10839568
+        pdf: https://faculty.washington.edu/weicaics/paper/papers/JinghanSKFESC2025.pdf
+
+- group: "2024"
+  items:
+    - title: "Bridging Incentives and Dependencies: An Iterative Combinatorial Auction Approach to Dependency-Aware Offloading in Mobile Edge Computing"
+      short: IEEE TMC 2024
+      selected: true
+      authors: ["H. Kang", "M. Li", "L. Lin", "S. Fan", "W. Cai"]
+      venue: IEEE Transactions on Mobile Computing, vol. 23, no. 12, pp. 12113–12130, 2024
+      status: published
+      links:
+        paper: https://ieeexplore.ieee.org/document/10543079
+        pdf: https://faculty.washington.edu/weicaics/paper/papers/HongKLFC2024.pdf
+    - title: "SemNFT: A Semantically Enhanced Decentralized Middleware for Digital Asset Immortality"
+      short: ACM MM 2024
+      selected: true
+      authors: ["L. Lin*", "H. Kang*", "X. Sun", "W. Cai"]
+      venue: ACM International Conference on Multimedia (ACM MM), 2024, pp. 11051–11059
+      status: published
+      links:
+        paper: https://dl.acm.org/doi/10.1145/3664647.3681114
+        pdf: https://faculty.washington.edu/weicaics/paper/papers/LehaoLKSC2024.pdf
+
+- group: "2023"
+  items:
+    - title: "Combinatorial Auction-enabled Dependency-Aware Offloading Strategy in Mobile Edge Computing"
+      short: IEEE WCNC 2023
+      authors: ["H. Kang", "M. Li", "S. Fan", "W. Cai"]
+      venue: IEEE Wireless Communications and Networking Conference (WCNC), 2023, pp. 1–6
+      status: published
+      links:
+        paper: https://ieeexplore.ieee.org/document/10118890
+        pdf: https://faculty.washington.edu/weicaics/paper/papers/HongKLFC2023.pdf
+
+- group: "2021"
+  items:
+    - title: "Blockchain-enabled COVID-19 Contact Tracing Solutions"
+      short: Wiley-IEEE 2021
+      authors: ["H. Kang", "Z. Zhang", "J. Dong", "H. Xu", "P. Valente Klaine", "L. Zhang"]
+      venue: "In <i>Wireless Blockchain: Principles, Technologies and Applications</i>, Wiley-IEEE Press, 2021, pp. 225–243"
+      status: published
+      links:
+        paper: https://ieeexplore.ieee.org/document/9598351
+    - title: "BeepTrace for COVID-19 Pandemic: A Demo"
+      short: BRAINS 2021
+      authors: ["H. Kang*", "Z. Zhang*", "J. Dong", "Y. Ji", "H. Xu", "L. Zhang"]
+      venue: Conference on Blockchain Research &amp; Applications for Innovative Networks and Services (BRAINS), 2021
+      status: published
+      links:
+        paper: https://ieeexplore.ieee.org/document/9569784
+        pdf: https://eprints.gla.ac.uk/243807/2/243807.pdf
+
+- group: Preprints
+  items:
+    - title: "Scaling LLM Agent Learning with Data Synthesis: A Comprehensive Survey"
+      short: OpenReview
+      authors: ["H. Zhang", "Y. Chen", "S. Fan"]
+      et_al: true
+      authors_note: 31 authors, including H. Kang
+      venue: OpenReview preprint
+      status: preprint
+    - title: "UltraMixer: A Compliant Zero-Knowledge Privacy Layer for Tokenized Real-World Assets"
+      short: IACR ePrint 2025
+      authors: ["Z. Li", "H. Kang", "X. Liu"]
+      venue: Cryptology ePrint Archive, Paper 2025/1715, 2025
+      status: preprint
+      links:
+        paper: https://eprint.iacr.org/2025/1715
+        pdf: https://eprint.iacr.org/2025/1715.pdf
+    - title: "CPSL: Representing Volumetric Video via Content-Promoted Scene Layers"
+      short: arXiv 2025
+      authors: ["K. Hu", "Y. Jin", "J. Liu", "X. Duan", "H. Kang", "X. Liu"]
+      venue: arXiv preprint arXiv:2511.14927, 2025
+      status: preprint
+      links:
+        arxiv: https://arxiv.org/abs/2511.14927

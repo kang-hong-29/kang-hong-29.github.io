@@ -1,0 +1,59 @@
+---
+layout: default
+---
+{%- assign p = site.data.profile -%}
+{%- assign rev_domain = p.email.domain | split: "" | reverse | join: "" -%}
+{%- assign total = 0 -%}
+{%- for g in site.data.publications -%}{%- assign total = total | plus: g.items.size -%}{%- endfor -%}
+
+<section class="hero" aria-labelledby="name">
+  <div>
+    <h1 class="name" id="name" tabindex="0" aria-label="{{ p.name }}, {{ p.name_zh }}"><span class="en" aria-hidden="true">{{ p.name }}</span><span class="zh" lang="zh-Hans" aria-hidden="true">{{ p.name_zh }}</span></h1>
+    <p class="hint" aria-hidden="true">↑ tap the name</p>
+    <p class="lead">{{ p.lead }}</p>
+    <p class="bio">{{ p.bio }}</p>
+    <p class="links">
+      {%- if p.cv %}
+      <a class="btn" href="{{ p.cv | relative_url }}">CV</a>
+      {%- endif %}
+      <a class="js-mail{% unless p.cv %} btn{% endunless %}" href="#contact" data-u="{{ p.email.user }}" data-h="{{ rev_domain }}">Email</a>
+      {%- for l in p.links %}
+      <a href="{{ l.url }}">{{ l.label }}</a>
+      {%- endfor %}
+    </p>
+  </div>
+  <figure class="fig">
+    <div class="frame"><canvas id="sig" role="img" aria-label="Five language-model agents, drawn as small grids of cache cells, pass compact messages to each other. Tap an agent to make it send one."></canvas></div>
+    <figcaption><span><b>Fig. 1</b>&ensp;Agents trade compact cache messages instead of text. Tap one to send.</span><span class="count" id="count" aria-live="polite"></span></figcaption>
+  </figure>
+</section>
+
+<section class="sec" id="news" aria-labelledby="news-h">
+  <h2 id="news-h"><small>01</small>News</h2>
+  <ol class="rows">
+    {%- for n in site.data.news %}
+    <li><span class="d">{{ n.date }}</span><span>{{ n.text }}</span></li>
+    {%- endfor %}
+  </ol>
+</section>
+
+<section class="sec" id="papers" aria-labelledby="papers-h">
+  <h2 id="papers-h"><small>02</small>Selected papers</h2>
+  <div>
+    <ol class="rows pubs">
+      {%- for g in site.data.publications %}{% for pub in g.items %}{% if pub.selected %}
+      {% include pub.html pub=pub %}
+      {%- endif %}{% endfor %}{% endfor %}
+    </ol>
+    <p class="more"><a href="{{ '/publications.html' | relative_url }}">All {{ total }} publications →</a></p>
+  </div>
+</section>
+
+<section class="sec" id="education" aria-labelledby="edu-h">
+  <h2 id="edu-h"><small>03</small>Education</h2>
+  <ol class="rows">
+    {%- for e in p.education %}
+    <li><span class="d">{{ e.when }}</span><span><span class="pt">{{ e.what }}</span><span class="pa">{{ e.where }}</span></span></li>
+    {%- endfor %}
+  </ol>
+</section>
