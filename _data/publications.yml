@@ -46,6 +46,13 @@
         pdf: https://aclanthology.org/2026.acl-long.2205.pdf
         arxiv: https://arxiv.org/abs/2604.22345
         code: https://github.com/weixuzhang/DPS
+    - title: "Double Auction Mechanism for Decentralized Exchange Aggregators Using Smart Contract-as-a-Service"
+      short: IEEE SMC 2026
+      authors: ["J. Sun", "H.-W. Long", "H. Kang", "A. El Saddik", "Y. Bian", "W. Cai"]
+      venue: IEEE International Conference on Systems, Man, and Cybernetics (SMC), 2026, pp. 3050–3055
+      status: published
+      links:
+        paper: https://ieeexplore.ieee.org/document/11788893
     - title: "SoK of RWA Tokenization: A Systematization of Concepts, Architectures, and Legal Interoperability"
       short: IEEE ICBC 2026
       authors: ["J. Luo", "X. Xiong", "Z. Li", "H. Kang", "X. Liu", "W. J. Knottenbelt", "K. Tinn"]
@@ -174,6 +181,13 @@
 
 - group: Preprints
   items:
+    - title: "RePT: 3D Geometry Emerges from 2D Relational Pretraining"
+      short: arXiv 2026
+      authors: ["X. Duan", "B. Hou", "X. Huang", "X. Guan", "J. Huang", "K. Hu", "Z. Sun", "H. Kang", "M. Bi", "X. Liu", "Y. Jin"]
+      venue: arXiv preprint arXiv:2611.31601, 2026
+      status: preprint
+      links:
+        arxiv: https://arxiv.org/abs/2611.31601
     - title: "Scaling LLM Agent Learning with Data Synthesis: A Comprehensive Survey"
       short: OpenReview
       authors: ["H. Zhang", "Y. Chen", "S. Fan"]
