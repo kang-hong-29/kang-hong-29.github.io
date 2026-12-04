@@ -7,7 +7,7 @@ description: >-
 url: "https://kang-hong-29.github.io"
 baseurl: ""
 lang: en
-updated: November 2026           # shown in the footer; bump when you edit content
+updated: December 2026          # shown in the footer; bump when you edit content
 
 # Build ---------------------------------------------------------------------
 markdown: kramdown

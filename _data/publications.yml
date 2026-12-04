@@ -7,6 +7,16 @@
 #   status    published | accepted | review | preprint
 #   links     paper | pdf | arxiv | openreview | code  (only verified URLs)
 
+- group: "2027"
+  items:
+    - title: "VIC-HTN: Verifiable Intent Compilation with LLMs as Untrusted Parsers"
+      short: AAAI 2027
+      selected: true
+      authors: ["H. Kang"]
+      et_al: true
+      venue: AAAI Conference on Artificial Intelligence (AAAI), 2027
+      status: accepted
+
 - group: Under review
   items:
     - title: "CacheWriter: Learning to Write Latent Messages for Frozen Language Models"
@@ -16,20 +26,13 @@
       et_al: true
       venue: Manuscript, 2026
       status: review
-    - title: "VIC-HTN: Verifiable Intent Compilation with LLMs as Untrusted Parsers"
-      short: AAAI 2027
-      selected: true
-      authors: ["H. Kang"]
-      et_al: true
-      venue: AAAI Conference on Artificial Intelligence (AAAI), 2027
-      status: review
 
 - group: "2026"
   items:
     - title: "TensorCommitments: A Lightweight Verifiable Inference for Large Language Models"
       short: NeurIPS 2026
       selected: true
-      authors: ["O. Baser", "E. Sadeghi", "E. Wang", "N. Vergauwen", "S. Kazemian", "H. Kang", "S. Chinchali", "S. Vishwanath"]
+      authors: ["O. Baser", "E. Sadeghi", "E. Wang", "N. Vergauwen", "S. Kazemian", "H. Kang", "S. P. Chinchali", "S. Vishwanath"]
       venue: Advances in Neural Information Processing Systems (NeurIPS), 2026
       status: accepted
       links:
