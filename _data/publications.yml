@@ -12,8 +12,7 @@
     - title: "VIC-HTN: Verifiable Intent Compilation with LLMs as Untrusted Parsers"
       short: AAAI 2027
       selected: true
-      authors: ["H. Kang"]
-      et_al: true
+      authors: ["H. Kang", "E. Wang", "O. Baser", "N. Vergauwen", "S. Kazemian", "E. Sadeghi", "W. Zhang", "Y. Chen", "X. Chen", "X. Liu"]
       venue: AAAI Conference on Artificial Intelligence (AAAI), 2027
       status: accepted
 
