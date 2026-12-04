@@ -81,9 +81,9 @@ ol{padding:0;list-style:none}
 .page-head p{margin-top:14px;color:var(--ink-2)}
 
 /* ---- Footer ---- */
-.foot{padding:clamp(40px,6vw,72px) 0 28px;border-top:1px solid var(--ink)}
-.foot .mail{font-size:clamp(26px,4.4vw,52px);font-weight:600;font-stretch:88%;letter-spacing:-.035em;overflow-wrap:anywhere;text-decoration-color:var(--accent);text-decoration-thickness:2px}
-.foot p{margin-top:28px;font:400 12px/1.5 var(--mono);color:var(--ink-3)}
+.foot{padding:28px 0;border-top:1px solid var(--ink)}
+.foot p{font:400 12px/1.5 var(--mono);color:var(--ink-3)}
+.foot a{color:inherit}
 
 @media (max-width: 820px){
   .hero,.sec{grid-template-columns:1fr}
