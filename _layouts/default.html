@@ -18,8 +18,7 @@
 
   {%- assign rev_domain = p.email.domain | split: "" | reverse | join: "" %}
   <footer class="foot" id="contact">
-    <a class="mail js-mail" data-fill href="#contact" data-u="{{ p.email.user }}" data-h="{{ rev_domain }}">{{ p.email.user }} [at] {{ p.email.domain }}</a>
-    <p>© {{ site.time | date: "%Y" }} {{ p.name }} {{ p.name_zh }} · Montréal · Updated {{ site.updated }}</p>
+    <p><a class="js-mail" href="#contact" data-u="{{ p.email.user }}" data-h="{{ rev_domain }}">Email</a> · © {{ site.time | date: "%Y" }} {{ p.name }} {{ p.name_zh }} · Montréal · Updated {{ site.updated }}</p>
   </footer>
 </div>
 <script src="{{ '/assets/js/site.js' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M' }}" defer></script>

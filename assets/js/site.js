@@ -3,11 +3,15 @@
   var root = document.documentElement;
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* ---- Email links: assembled at runtime; data-fill also shows the address ---- */
+  /* ---- Email links: the address is never shown on the page; the mailto: link
+     is built only when someone clicks, focuses or right-clicks the link ---- */
   document.querySelectorAll('.js-mail').forEach(function(a){
-    var m = a.getAttribute('data-u') + '@' + a.getAttribute('data-h').split('').reverse().join('');
-    a.setAttribute('href', 'mailto:' + m);
-    if (a.hasAttribute('data-fill')) a.textContent = m;
+    function arm(){
+      if (a.hasAttribute('data-armed')) return;
+      a.setAttribute('data-armed', '');
+      a.setAttribute('href', 'mailto:' + a.getAttribute('data-u') + '@' + a.getAttribute('data-h').split('').reverse().join(''));
+    }
+    ['focus', 'click', 'contextmenu'].forEach(function(e){ a.addEventListener(e, arm); });
   });
 
   /* ---- Name: decodes from noise on load; tap swaps Hong Kang ⇄ 康宏 ---- */

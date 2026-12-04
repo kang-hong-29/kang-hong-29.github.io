@@ -4,7 +4,8 @@ name_zh: 康宏
 portrait: /assets/img/avatar/me.jpg
 cv:            # CV link hidden for now; set to /assets/pdf/CV_HongKang.pdf to show it again
 
-# The address is assembled in the browser to keep it away from simple scrapers.
+# The address is never printed on the page: the "Email" links build a mailto:
+# only when clicked, to keep it away from scrapers.
 email:
   user: hong.kang
   domain: mail.mcgill.ca

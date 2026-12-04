@@ -16,7 +16,7 @@ layout: default
       {%- if p.cv %}
       <a class="btn" href="{{ p.cv | relative_url }}">CV</a>
       {%- endif %}
-      <a class="js-mail{% unless p.cv %} btn{% endunless %}" href="#contact" data-u="{{ p.email.user }}" data-h="{{ rev_domain }}">Email</a>
+      <a class="js-mail" href="#contact" data-u="{{ p.email.user }}" data-h="{{ rev_domain }}">Email</a>
       {%- for l in p.links %}
       <a href="{{ l.url }}">{{ l.label }}</a>
       {%- endfor %}
